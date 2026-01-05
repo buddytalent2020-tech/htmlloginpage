@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Login Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f2f2f2;
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px;
+            width: 250px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Login</h2>
+
+    <!-- Contact Number -->
+    <input type="text" id="contact" placeholder="Contact Number">
+
+    <br>
+
+    <!-- Password -->
+    <input type="password" id="password" placeholder="Password">
+
+    <br>
+
+    <!-- Login Button -->
+    <button onclick="login()">Login</button>
+
+    <script>
+        function login() {
+            const contact = document.getElementById("contact").value;
+            const password = document.getElementById("password").value;
+
+            if (contact === "" || password === "") {
+                alert("Please fill all fields");
+                return;
+            }
+
+            // DEMO login check
+            if (contact === "9876543210" && password === "1234") {
+                alert("Login Successful ✅");
+            } else {
+                alert("Invalid contact number or password ❌");
+            }
+        }
+    </script>
+
+</body>
+</html>
